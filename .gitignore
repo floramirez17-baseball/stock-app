@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Virtual environment (managed by uv — don't upload to GitHub)
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# uv project files (Streamlit Cloud uses requirements.txt instead)
+.python-version
+pyproject.toml
+uv.lock
+
+# Environment variables / secrets (uncomment if you add a .env file)
+# .env
+
+# OS files
+.DS_Store
+Thumbs.db
